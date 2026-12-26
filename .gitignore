@@ -1,0 +1,13 @@
+# Retail game files and everything generated from them stay private.
+orig/Jazz/
+takeme/
+build/
+iso/
+dist/
+tmp/
+.devkit-path
+.codegraph/
+__pycache__/
+*.pyc
+tools/psm2wav
+tools/host/

@@ -1,0 +1,17 @@
+Third-party notices and distribution boundary
+
+Jazz Jackrabbit is a game by Epic MegaGames. Its original data files,
+artwork, audio, levels and trademarks are not distributed by this
+source repository. Converted assets generated from those files are also
+not distributed. Their use requires the rights holder's permission.
+
+The 3DO Portfolio SDK, its headers, libraries, tools, BIOS images and
+related binaries are not distributed by this source repository. The
+source references SDK APIs but does not grant any SDK redistribution
+right.
+
+The host music path uses libxmp as an external, pinned dependency. It is
+not included in the source archive and retains its own license.
+
+Only the original source and documentation in this repository are
+covered by the root ISC license. See LICENSE.
